@@ -1,0 +1,62 @@
+# 老王的AICodeMirror自动重置脚本 - Git忽略规则
+
+# 敏感信息和配置文件
+secure_config.json
+config.py
+*.key
+*.pem
+*.p12
+
+# 运行时生成的文件
+*.log
+aicodemirror_reset.log
+debug.log
+error.log
+
+# 截图和临时文件
+screenshots/
+temp/
+*.tmp
+*.temp
+
+# Python缓存和编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 虚拟环境
+venv/
+env/
+.env
+.venv
+
+# IDE和编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 浏览器用户数据目录
+user_data/
+chrome_data/
+
+# 备份文件
+*.bak
+*.backup
+*.old
+
+# 测试和调试文件
+test_*.py
+debug_*.py
+*_test.py
